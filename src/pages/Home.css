@@ -1,0 +1,67 @@
+/* HERO SECTION */
+
+.hero {
+    background-color: #777;
+    color: white;
+    text-align: center;
+    padding: 4rem 1rem;
+  }
+  
+  .hero-title {
+    font-size: 4rem;
+    font-family: "Georgia", serif;
+    margin-bottom: 2rem;
+  }
+  
+  .album-btn {
+    font-size: 1.2rem;
+    padding: 0.5rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .play-btn {
+    margin: 0 auto;
+    width: 70px;
+    height: 70px;
+    border: 2px solid #17a2b8;
+    border-radius: 50%;
+    color: #17a2b8;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  
+  /* TOURS SECTION */
+  
+  .tours {
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 0 1rem;
+  }
+  
+  .tours h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-weight: bold;
+  }
+  
+  .tour-row {
+    display: grid;
+    grid-template-columns: 1fr 2fr 3fr 1.5fr;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid #ccc;
+    gap: 1rem;
+  }
+  
+  .tour-row span {
+    font-size: 0.9rem;
+  }
+  
+  .tour-row button {
+    background-color: #56ccf2;
+    border: none;
+  }
+  
